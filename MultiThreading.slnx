@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BasicSyntax/BasicSyntax.csproj" />
+  <Project Path="MultiThreading/MultiThreading.csproj" />
+</Solution>
