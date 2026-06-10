@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="BasicSyntax/BasicSyntax.csproj" />
   <Project Path="MultiThreading/MultiThreading.csproj" />
+  <Project Path="OffloadTask/OffloadTask.csproj" Id="de330051-4cc3-4835-9923-915b3a774673" />
 </Solution>
